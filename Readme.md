@@ -179,6 +179,32 @@ Once the backend is running, visit:
 
 ---
 
+## 🤝 Contributing
+
+Contributions are welcome! Whether it's a bug fix, new feature, or documentation improvement — we'd love your help.
+
+Please read our **[Contributing Guide](https://github.com/ASHUTOSH-KUMAR-RAO/CineAI/blob/main/CONTRIBUTING.md)** before submitting a Pull Request.
+
+1. Fork the repository
+2. Create your branch — `git checkout -b feature/your-feature`
+3. Commit your changes — `git commit -m "feat: add your feature"`
+4. Push to the branch — `git push origin feature/your-feature`
+5. Open a Pull Request
+
+---
+
+## 📝 Changelog
+
+See [CHANGELOG.md](https://github.com/ASHUTOSH-KUMAR-RAO/CineAI/blob/main/CHANGELOG.md) for a full history of changes.
+
+---
+
+## 📄 License
+
+This project is licensed under the **MIT License** — see the [LICENSE](https://github.com/ASHUTOSH-KUMAR-RAO/CineAI/blob/main/LICENSE) file for details.
+
+---
+
 ## 🔗 Useful Links
 
 - [FastAPI Docs](https://fastapi.tiangolo.com/)

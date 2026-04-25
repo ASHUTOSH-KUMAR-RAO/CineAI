@@ -1,7 +1,8 @@
-
 # 🤝 Contributing to CineAI
 
 Thank you for your interest in contributing to CineAI! We welcome contributions from everyone. This guide will help you get started.
+
+> 📌 **Repository:** [github.com/ASHUTOSH-KUMAR-RAO/CineAI](https://github.com/ASHUTOSH-KUMAR-RAO/CineAI)
 
 ---
 
@@ -9,7 +10,6 @@ Thank you for your interest in contributing to CineAI! We welcome contributions 
 
 - [Code of Conduct](#code-of-conduct)
 - [Getting Started](#getting-started)
-- [Project Structure](#project-structure)
 - [Development Setup](#development-setup)
 - [How to Contribute](#how-to-contribute)
 - [Pull Request Guidelines](#pull-request-guidelines)
@@ -43,7 +43,7 @@ Make sure you have the following installed:
 ### 1. Fork & Clone the repository
 
 ```bash
-git clone https://github.com/your-username/CineAI.git
+git clone https://github.com/ASHUTOSH-KUMAR-RAO/CineAI.git
 cd CineAI
 ```
 
@@ -135,7 +135,7 @@ Follow the [commit message guidelines](#commit-message-guidelines) below.
 git push origin feature/your-feature-name
 ```
 
-Then open a Pull Request on GitHub.
+Then open a Pull Request at → [github.com/ASHUTOSH-KUMAR-RAO/CineAI/pulls](https://github.com/ASHUTOSH-KUMAR-RAO/CineAI/pulls)
 
 ---
 
@@ -181,7 +181,9 @@ style(ui): fix button alignment on movie card
 
 ## 🐛 Reporting Bugs
 
-If you find a bug, please open an issue with the following details:
+If you find a bug, please open an issue at → [github.com/ASHUTOSH-KUMAR-RAO/CineAI/issues](https://github.com/ASHUTOSH-KUMAR-RAO/CineAI/issues)
+
+Include the following details:
 
 - **Title** — A clear, descriptive title
 - **Description** — What happened vs what you expected
@@ -193,7 +195,9 @@ If you find a bug, please open an issue with the following details:
 
 ## 💡 Suggesting Features
 
-Have an idea? Open a feature request issue with:
+Have an idea? Open a feature request at → [github.com/ASHUTOSH-KUMAR-RAO/CineAI/issues](https://github.com/ASHUTOSH-KUMAR-RAO/CineAI/issues)
+
+Include:
 
 - **Title** — A clear feature name
 - **Problem** — What problem does this solve?
